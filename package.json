@@ -587,7 +587,7 @@
         "@types/mocha": "^5.2.6",
         "@types/node": "^10.17.19",
         "@types/vscode": "^1.67.0",
-        "glob": "^7.1.6",
+        "glob": "^14.0.6",
         "mocha": "^12.0.2",
         "oxlint": "^1.86.0",
         "typescript": "^3.8.3",
